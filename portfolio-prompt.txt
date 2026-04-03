@@ -1,0 +1,49 @@
+Create a premium one-page personal portfolio website for Dhruv Sharma, a Meta Ads Specialist and performance marketer based in New Delhi, India.
+
+The site should feel cinematic, polished, and high-conviction, with strong motion design and elegant scroll-based storytelling. Avoid generic startup SaaS design. The visual direction should feel like a mix of editorial portfolio, marketing intelligence dashboard, and modern creative studio.
+
+Core brand positioning:
+- Dhruv Sharma
+- Meta Ads Specialist
+- Focus: paid social, lead generation, funnel optimization, Meta Pixel, Conversion API, audience testing, campaign scaling
+- Also highlight experience in iGaming, casino, sportsbook, and player acquisition funnels
+- Tone: strategic, analytical, performance-driven, premium, confident
+
+Content sections to include:
+- Hero section with a bold headline, short positioning statement, animated stats, and CTA buttons
+- About section explaining his experience in Meta Ads, full-funnel campaign execution, and optimization mindset
+- Expertise section with cards for paid social strategy, creative testing, funnel optimization, tracking accuracy, and multi-GEO scaling
+- Experience / timeline section covering freelance Meta Ads work from 2022 to present
+- Showcase section emphasizing lead quality, CPA/CPL control, creative refresh loops, and CRM handoff discipline
+- Contact section with email, LinkedIn, and resume CTA
+
+Animation and motion requirements:
+- Use layered animated gradients or soft 3D ambient blobs in the background
+- Add smooth scroll reveal animations for sections and cards
+- Use subtle parallax or mouse-reactive motion in the hero
+- Add animated counters for key stats
+- Add marquee or ticker-style movement for core skills
+- Include hover motion on buttons and cards
+- Motion should feel intentional and premium, not noisy or gimmicky
+
+Design requirements:
+- Desktop and mobile responsive
+- Use expressive typography, not default system fonts
+- Use a rich dark theme with contrasting neon or fresh accent colors, but avoid purple-heavy palettes
+- Use glassmorphism or translucent layered surfaces sparingly and tastefully
+- Prioritize clean hierarchy, high readability, and strong visual rhythm
+- Make the hero section especially impressive and portfolio-worthy
+
+Technical preferences:
+- Build with clean HTML, CSS, and JavaScript or React if appropriate
+- Keep code organized and production-friendly
+- Ensure animations degrade gracefully for reduced-motion users
+
+Resume-informed details to reflect:
+- 3+ years of hands-on Meta Ads experience
+- Lead generation and customer acquisition across international GEOs
+- Campaign setup, creative testing, audience targeting, funnel analysis, and tracking implementation
+- Experience improving lead quality, reducing CPL/CPA, and building reliable launch-to-CRM workflows
+- iGaming specialization in casino, sportsbook, betting-related offers, registration funnels, and approval-sensitive environments
+
+The final result should look like a real premium portfolio that could help Dhruv win freelance clients or performance marketing roles immediately.
